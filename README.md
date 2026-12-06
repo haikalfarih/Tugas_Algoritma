@@ -10,7 +10,7 @@ Anggota :
 
 ## Latar belakang 
 
-pencaarian data adalah sistem operasi dasar dalam pemrograman dan ada banyak algoritma pencarian yang memiliki hasil akhir yang sama, namun kecepatan dan penggunaan memorinyya berbeda, dari sininlah kami menguji tiga algoritma, yaitu **Linear Search**, **Binary Search**, dan **Jump Search** untuk mencari penggunaan mana yang lebih efisien untuk pencarian data dari tiga algoritma.
+pencarian data adalah sistem operasi dasar dalam pemrograman dan ada banyak algoritma pencarian yang memiliki hasil akhir yang sama, namun kecepatan dan penggunaan memorinyya berbeda, dari sininlah kami menguji tiga algoritma, yaitu **Linear Search**, **Binary Search**, dan **Jump Search** untuk mencari penggunaan mana yang lebih efisien untuk pencarian data dari tiga algoritma.
 
 ## Tujuan
 
@@ -51,9 +51,9 @@ Hasil uji memiliki selisih waktu dan penggunaan ram yang kecil, dan bisa berbeda
 ## Kesimpulan 
 
 1. Jump Search memberikan hasil eksekusi tercepat dengan selisih yang sangat berbeda dari algoritma lainnya, namun penggunaan ram yang lebih banyak dari kedua algoritma lain, akan tapi selisihnya tidak begitu besar
-2. Binary search memberikan selisih hasik eksekusi yang sangat jauh dari jump search, namun penggunaan ramnya lebih sedikit dibandingkan dengan kudua algoritma lainnya
+2. Binary search memberikan selisih hasil eksekusi yang sangat jauh dari jump search, namun penggunaan ramnya lebih sedikit dibandingkan dengan kudua algoritma lainnya
 3. Linear search memiliki selisih waktu yang tidak jauh berbeda dengan binary search, juga penggunaan ramnya terpaut lebih sedikit dari jump search namun lebih banyak dari binary search
 
 ## Rekomendasi
 
-
+atas hasil uji kita merekomendasikan penggunaan algoritma Jump Search karena memiliki selisih waktu yang jauh lebih cepat di bandingkan algoritma lainnya, walaupun penggunaan RAM nya paling besar tapi selisih nya tidak begitu besar.

@@ -17,7 +17,7 @@ int LinearSearch(int arr[], int length, int value) {
 }
 
 int main() {
-    //Data sudah diurutkan dari kecil ke besar agar Binary Search valid
+    //Data sudah diurutkan dari kecil ke besar agar Linear Search valid
     int numbers[] = {5, 8, 12, 15, 23};
     int length = sizeof(numbers) / sizeof(numbers[0]);
 
